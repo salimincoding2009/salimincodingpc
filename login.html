@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="login.css">
+  <script src=""></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+  <label>
+    <input type="checkbox">
+    <div class="toggle">
+      <span class="top_line common"></span>
+      <span class="middle_line common"></span>
+      <span class="bottom_line common"></span>
+    </div>
+
+    
+  <div class="slide">
+  <h2>salimco</h2><br><br><br>
+  <ol>
+    <li><a href="../data/salim limted.html"><ion-icon name="home"></ion-icon>Home</a></li>
+    <li><a href="#"><ion-icon name="people-circle"></ion-icon>about</a></li>
+    <li><a href="#"><ion-icon name="build-outline"></ion-icon>services</a></li>
+    <li><a href="../data/basic programing.html"><ion-icon name="call"></ion-icon>contact</a></li>
+    <li><a href="../data/data proccesing/data-procceessing.html">privacy</a></li><hr>
+    <li><a href="#">Login</a></li>
+    <li><a href="../login/signup.html">sign up</a></li>
+  </ol>
+</div>
+</label>
+<nav>
+  
+    <input type="checkbox" id="check">
+    <label for="check" class="checkbtn">
+        <i class="fa-solid fa-bars"></i>
+    </label>
+    <label class="logo">salimco</label>
+    <ul>
+        <li title="Home"><a  href="../login/login.html"><ion-icon name="home"></ion-icon>Home</a></li>
+        <li title="ABOUT"><a href=""><ion-icon name="people-circle"></ion-icon>about</a></li>
+        <li title="services"><a href="../login/side-bar.html"><ion-icon name="build-outline"></ion-icon>services</a></li>
+     <li title="contact"><a href="../login/contact.html"><ion-icon name="call"></ion-icon>contact</a></li>
+</div>
+</ul>
+</nav>
+<marquee></marquee>
+<br><br><h1>welcome to SALIM IN CODING</h1><br>
+<p>for web developing and treaning of computer such as diploma in data processing,diploma in programing</p><br>
+  <div class="container">
+    <img src="pc 1.jpg" alt="photo">
+    <button onclick="console.log(`cart quantity: ${cartQaunttity}`)">show quantity</button>
+
+    <button onclick="cartQaunttity = cartQaunttity + 1;
+    console.log(`cart quantity: ${cartQaunttity}`);
+    ">add to cart</button>
+  
+    <button onclick="cartQaunttity = cartQaunttity + 2;
+    console.log(`cart quantity: ${cartQaunttity}`);
+    ">+2</button>
+  
+    <button onclick="cartQaunttity = cartQaunttity + 3;
+    console.log(`cart quantity: ${cartQaunttity}`);
+    ">+3</button>
+  
+    <button onclick="cartQaunttity = 0;
+    console.log('cart was reset');
+    console.log(`cart quantity: ${cartQaunttity}`);
+    ">reset cart</button>
+  
+    <script>
+     let cartQaunttity = 0;
+  
+    </script>
+  </div>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="shotcut icon" href="si.jpg">
+    <link rel="stylesheet" href="producctsecond.css">
+</head>
+<body>
+       <!--header-->
+  <nav>
+    <label class="logo">salim incoding </label>
+  <ul class="nav">
+    <li class="active" title="Home"><a href="index.html"><ion-icon name="home"></ion-icon>Home</a></li>
+    <li><a href="about mme.html" title="About"><ion-icon name="person-circle"></ion-icon>About</a></li>
+    <li><a href="contact foam.html" data-toggle="modal"data-target="modal-cantact-foam" title="contact us"><ion-icon name="call"></ion-icon>contact us</a></li>
+    <li><a href="sing up.html" title="sign up"><ion-icon name="person-circle"></ion-icon>sing up</a></li>
+    <li><a href="img.html" title="Login"><ion-icon name="person-circle"></ion-icon>Login</a></li>
+</ul>
+</nav>
+<div class="hero-image">
+  <div class="hero-text">
+    <h1 style="font-size:52px; position: relative; display: inline-block;">sale</h1><br>
+    <p>90% on popular product!</p><br>
+  </div>
+</div><br>
+<input type="text" placeholder="Search product" title="Type product" class="inpu"><button class="in" title="Search">GO</button> show:<button class="mm">all</button> <button class="mm">category</button> <button class="mm">category</button> <button class="mm">category</button> <button class="mm">category</button> <button class="mm">category</button><button class="mm">...</button>
+<br>
+<div class="column">
+        <div class="card">
+          <img src="tech_phone.jpg" alt="Mike" style="width:100%">
+          <div class="container" style="text-align: center;">
+            <h2>hp 360pb</h2>
+            <p class="title">core i5</p>
+            <p>$100</p><br>
+            <p><button class="button" title="click here contact us"><a href="check.html" class="a">add to cart</a></button></p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="card">
+          <img src="tech_camera.jpg" alt="Mike" style="width:100%">
+          <div class="container" style="text-align: center;">
+            <h2>hp 360pb</h2>
+            <p class="title">core i5</p>
+            <p>$100</p><br>
+            <p><button class="button" title="click here contact us"><a href="check.html" class="a">add to cart</a></button></p>
+            <p></p>
+          </div>
+        </div>
+      </div>
+      <div class="column">
+        <div class="card">
+          <img src="tuts-hub.jpg" alt="Mike" style="width:100%">
+          <div class="container" style="text-align: center;">
+            <h2>hp 360pb</h2>
+            <p class="title">core i5</p>
+            <p>$100</p><br>
+            <p><button class="button" title="click here contact us"><a href="check.html" class="a">add to cart</a></button></p>
+            <p></p>
+          </div>
+        </div>
+      </div><br>
+      <div class="column">
+        <div class="card">
+          <img src="tech_tablet.jpg" alt="Mike" style="width:100%">
+          <div class="container" style="text-align: center;">
+            <h2>hp 360pb</h2>
+            <p class="title">core i5</p>
+            <p>$100</p><br>
+            <p><button class="button" title="click here contact us"><a href="check.html" class="a">add to cart</a></button></p>
+            <p></p>
+          </div>
+        </div><br>  
+</body>
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+</html>

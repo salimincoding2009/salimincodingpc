@@ -1,0 +1,34 @@
+body{
+  background-color: rgb(216, 224, 224);
+  background-size: 10px;
+  background-attachment: fixed;
+}
+button{
+  background-color: #100db0;
+  color: white;
+  border: none;
+  border-radius: 11px;
+  width: 250px;
+  height: 40px;
+  margin: 0 450px;
+  cursor: pointer;
+}
+
+img{
+  margin: auto;
+  display: block;
+  border-radius: 500px;
+  width: 100px;
+  height: 100px;
+}
+input{
+  margin: 0 450px;
+  width: 250px;
+  height: 40px;
+  border-radius: 5px;
+}
+.Home{
+  font-size: 17px;
+  padding: 70px 560px;
+  display: inline-block;
+}

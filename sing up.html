@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="shotcut icon" href="icon.jpg">
+<title>register</title>
+<style>
+body, html {
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 30px;
+  text-decoration: none;
+  font-size: 19px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+.side-img{
+  width: 80px;
+  height: 77px;
+  margin: 5px 26px;
+  border-radius: 50px;
+}
+
+@media screen and (max-height: 100px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+.side-input{
+  border: none;
+  height: 25px;
+}
+
+
+.bg-img {
+  /* The image used */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("img/pc\ 1.jpg");
+
+  min-height: 705px;
+
+  /* Center and scale the image nicely */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.container {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  right: 0;
+  max-width: 410px;
+  max-height: 669px;
+  padding: 14px;
+  background-color: white;
+  border-radius: 3px;
+}
+input[type=text], input[type=password] {
+  width: 100%;
+  padding: 10px;
+  margin: 2px 0 50px 0;
+  border: none;
+  background: #f1f1f1;
+}
+
+input[type=text]:focus, input[type=password]:focus {
+  background-color: #ddd;
+  outline: none;
+}
+.btn {
+  background-color: #0439aa;
+  color: white;
+  padding: 5px 20px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  opacity: 0.9;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  opacity: 1;
+}
+
+.cencel {
+  background-color: #aa4f04;
+  color: white;
+  padding: 5px 20px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  opacity: 0.9;
+  border-radius: 5px;
+}
+
+.cencel:hover {
+  opacity: 1;
+}
+.cc{
+  background-color: rgb(177, 16, 16);
+  border: none;
+  border-radius: none;
+  margin: -5px 300px;
+  padding: 7px 15px;
+  color: #000000;
+  border-radius: 5px;
+  position: relative;
+}
+.ccc{
+  color: #ffffff;
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+  <div class="bg-img">
+  <div id="mySidenav" class="sidenav">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+    <img src="icon.jpg" alt="" class="side-img">
+    <h1 style="color: white; font-size: 20px;">salim incoding</h1>
+    <input type="search" id="mySearch" onkeyup="myFunction()" dir="auto" placeholder="search......" class="side-input">
+    <a href="index.html">Home</a>
+    <a href="about mme.html">About</a>
+    <a href="producct second.html">Product</a>
+    <a href="sing up.html">Contact</a>
+    <hr>
+    <a href="img.html">Login</a>
+    <a href="sing up.html">Register</a>
+  </div>
+  <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span>
+  <br>  
+  <form action="php/conn.php" class="container" method="post">
+    <h1 style="text-align: left; text-transform: uppercase;">Register</h1><hr>  
+    <label for="fist name"><b>Full name</b></label>
+    <input type="text" placeholder="Enter your full name" name="fname" >
+    <label for="email"><b>Email</b></label>
+    <input type="text" placeholder="Enter Email" name="email">
+    <label for="psw"><b>Password</b></label>
+    <input type="password" placeholder="Enter Password" name="password" id="myInput"> 
+    <input type="checkbox" onclick="myFunction()">Show password<br><br>
+    <button type="submit" class="btn">Register</button><br>
+    <p style="text-align: center;">Or</p>
+    <button class="cencel"><a href="img.html" class="ccc">Login</a></button><br><br>
+    <button class="cc" style="text-align: left;"><a href="index.html" class="ccc">cencel</a></button>
+  </form>
+</div>
+
+<p></p>
+
+</body>
+<script>
+  function openNav() {
+    document.getElementById("mySidenav").style.width = "150px";
+  }
+  
+  function closeNav() {
+    document.getElementById("mySidenav").style.width = "0";
+  }
+  function myFunction() {
+  var input, filter, ul, li, a, i;
+  input = document.getElementById("mySearch");
+  filter = input.value.toUpperCase();
+  ul = document.getElementById("side");
+  a = ul.getElementsByTagName("a");
+  for (i = 0; i < li.length; i++) {
+    a = li[i].getElementsByTagName("a")[0];
+    if (a.innerHTML.toUpperCase().indexOf(filter) > -1) {
+      li[i].style.display = "";
+    } else {
+      li[i].style.display = "none";
+    }
+  }
+}
+function myFunction() {
+  var x = document.getElementById("myInput");
+  if (x.type === "password") {
+    x.type = "text";
+  } else {
+    x.type = "password";
+  }
+}
+  </script>
+
+</html>

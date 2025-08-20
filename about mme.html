@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+  <html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="shotcut icon" href="icon.jpg">
+
+  <title>about us</title>
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+.column {
+  float: left;
+  margin: 0 30%;
+  width: 37.5%;
+  margin-bottom: 14px;
+  padding: 0 10px;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  margin: 50px;
+  border-radius: 10px;
+}
+
+.about-section {
+  padding: 20px;
+  text-align: center;
+  background-color: #474e5d;
+  color: white;
+}
+
+.container {
+  padding: 0 14px;
+}
+
+.container::after, .row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.title {
+  color: grey;
+}
+
+.button {
+  border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 8px;
+  color: white;
+  background-color: #000;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 5px;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background-color: #555;
+}
+
+@media screen and (max-width: 650px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+.cc{
+  width: 200px;
+  height: 200px;
+  border-radius: 100px;
+}
+.a{
+  color: #fff;
+  text-decoration: none;
+}
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 30px;
+  text-decoration: none;
+  font-size: 19px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+@media screen and (max-height: 100px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+.color{
+  background-color: #474e5d;
+}
+.side-input{
+  border: none;
+  height: 25px;
+}
+.side-img{
+  width: 80px;
+  height: 77px;
+  margin: 5px 26px;
+  border-radius:50px;
+}
+.gmail{
+  text-decoration: none;
+  color: blue;
+}
+.gmail:hover{
+  text-decoration: underline;
+  color: #000;
+}
+</style>
+</head>
+<body>
+  <div class="color">
+  <div id="mySidenav" class="sidenav">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+    <img src="icon.jpg" alt="" class="side-img"  >
+    <h1 style="color: white; font-size: 20px;">salim incoding</h1>
+    <input type="search" placeholder="search...." id="" class="side-input">
+    <a href="index.html">Home</a>
+    <a href="about mme.html">About</a>
+    <a href="producct second.html">Product</a>
+    <a href="contact foam.html">Contact</a>
+    <hr>
+    <a href="img.html">Login</a>
+    <a href="sing up.html">Register</a>
+  </div>
+  <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span>
+</div>
+<div class="about-section">
+  <img src="icon.jpg" alt="" class="cc">
+  <h1>About Us</h1>
+  <p>salim incoding for pc sale and accossries of computer</p>
+</div>
+  <h2 style="text-transform: uppercase; text-align: center;">about the web</h2>
+</div> 
+<h2 style="text-align:center">Our Team</h2>
+<div class="row">
+  <div class="column">
+    <div class="card">
+      <img src="img/ceo.jpg" alt="salim" style="width:100%">
+      <div class="container" style="text-align: center;">
+        <h2>salim kabir</h2><hr>  
+        <p class="title">CEO & Founder</p>
+        <a href="https://salimincodin2009@gmail.com" target="_blank" class="gmail">salimincoding2009@gmail.com</a>
+        <p><button class="button" title="click here contact us"><a href="contact foam.html" class="a">Contact</a></button></p>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+<script>
+    function openNav() {
+    document.getElementById("mySidenav").style.width = "150px";
+  }
+  
+  function closeNav() {
+    document.getElementById("mySidenav").style.width = "0";
+  }
+</script>
+</html>

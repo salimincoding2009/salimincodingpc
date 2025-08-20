@@ -1,0 +1,72 @@
+*{
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+}
+body{
+  font-family: 'Courier New', Courier, monospace;
+}
+.menu-bar{
+  background: #000;
+  height: 80px;
+  width: 100%;
+}
+.menu-bar ul{
+  display: inline-flex;
+  color: #fff;
+}
+.menu-bar ul li{
+  height: 25px;
+  width: 70px;
+  margin: 30px;
+  padding: 0 10px;
+  text-transform: capitalize;
+}
+.active, .menu-bar ul li:hover{
+  background-color: #b20a0a;
+  border-radius: 3px;
+}
+.menu-bar ul li a{
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+.sub-menu-1{
+  display: none;
+}
+.menu-bar ul li:hover .sub-menu-1{
+  display: block;
+  position: absolute;
+  background:  #400404;
+  margin-top: 15px;
+  margin-left: -15px;
+}
+.menu-bar ul li:hover .sub-menu-1 ul{
+  display: block;
+  margin: 10px;
+}
+.menu-bar ul li:hover .sub-menu-1 ul li{
+  width: 150px;
+  padding: 10px;
+  border-bottom: 1px dotted #fff;
+  background: transparent;
+  border-radius: 0;
+  text-align: left;
+}
+.menu-bar ul li:hover .sub-menu-1 ul li:last-child{
+  border-bottom: none;
+}
+.menu-bar ul li:hover .sub-menu-1 ul li a:hover{
+  color: #b20a0a;
+}
+
+section{
+  background: url(my\ logo.png) no-repeat;
+  background-size: cover;
+  height: calc(100vh - 30px);
+}
+
+
+

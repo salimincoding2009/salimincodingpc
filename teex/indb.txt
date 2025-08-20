@@ -1,0 +1,6 @@
+show databases;
+create database lodb;
+use lodb;
+create table logtbl (sno int (2) auto_increment not null,email varchar (40),password varchar(10),primary key(sno));
+describe logtbl;
+select * from logtbl; 

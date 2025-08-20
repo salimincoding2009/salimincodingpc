@@ -1,0 +1,125 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background: #fff;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.slide{
+  height: 100%;
+  width: 200px;
+  position: absolute;
+  background-color: #700707;
+  transition: 0.5s ease;
+  transform: translateX(-200px);
+}
+h1{
+  color: #ef7448d2;
+  font-weight: 800;
+  text-align: right;
+  padding: 15px 0;
+  padding-right: 15px;
+  pointer-events: none;
+}
+ul li{
+  list-style: none;
+}
+ul li a{
+  color: #ccd9ed;
+  font-weight: 500;
+  padding: 10px 0;
+  display: block;
+  text-transform: capitalize;
+  text-decoration: none;
+  transition: 0.2s ease-out;
+}
+ul li:hover a{
+  color: #fff;
+  background-color: #e9540a;
+}
+
+input{
+  display: none;
+  visibility: hidden;
+}
+.toggle{
+  position: absolute;
+  height: 30px;
+  width: 30px;
+  top: 15px;
+  left: 9px;
+  z-index: 1;
+  cursor: pointer;
+  border-radius: 2px;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(248, 246, 246, 0.941);
+}
+.toggle .common{
+  position: absolute;
+  height: 3px;
+  width: 20px;
+  background-color: #de400b;
+  border-radius: 50px;
+  transition: 0.3s ease;
+  top: 20;
+  -webkit-appearance: none;
+}
+.toggle .top_line{
+  top: 7px;
+  left: 15px;
+  transform: translate(-50%,-3%);
+}
+.toggle .middle_line{
+  top: 15px;
+  left: 15px;
+  transform: translate(-50%,-3%);
+}
+.toggle .bottom_line{
+  top: 23px;
+  left: 15px;
+  transform: translate(-50%,-5%);
+}
+input:checked ~ .toggle .top_line{
+  left: 2px;
+  top: 14px;
+  width: 25px;
+  transform: rotate(45deg);
+}
+input:checked ~ .toggle .bottom_line{
+  left: 2px;
+  top: 14px;
+  width: 25px;
+  transform: rotate(-45deg);
+}
+input:checked ~ .toggle .middle_line{
+ opacity: 0;
+  transform: translateX(20px);
+}
+input:checked ~ .slide{
+  transform: translateX(0);
+  box-shadow: 0 0 5px rgba(189, 182, 182, 0.987);
+}
+h2{
+  padding: 0 200px;
+  font-weight: bolder;
+  text-transform: uppercase;
+}
+h3{
+  padding: 0 230px;
+  font-size: 20px;
+  font-weight: 400;
+}
+p{
+font-size: 15px;
+color: #000000d2;
+padding: 0 100px;
+}
+select{
+  width: 130px;
+  height: 35px;
+  border-radius: 5px;
+  margin: 50px 150px;
+}

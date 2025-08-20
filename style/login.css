@@ -1,0 +1,253 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+nav{
+    background: #000;
+    height: 62px;
+    width: 100%;
+}
+label.logo{
+    color: white;
+    font-size: 30px;
+    line-height: 65px;
+    padding: 0 80px;
+
+}
+nav ul{
+    float: right;
+    margin-right: 200px;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 65px;
+    margin: 0 7px;
+}
+nav ul li a{
+    color: white;
+    font-size: 15px;
+    padding: 5px 9px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    cursor: pointer;
+  
+}
+a.active,a:hover{
+    background: #850505;
+    transition: .10s;
+}
+nav ul li ion-icon{
+    margin-right: 9px;
+    color: white;
+    size: 50px;
+}
+.checkbtn{
+    font-size: 30px;
+    color: white;
+    float: right;
+    line-height: 80px;
+    margin-right: 50px;
+    cursor: pointer;
+    display: none;
+}
+#check{
+    display: none;
+}
+@media (max-width:952px){
+    lable.logo{
+        font-size: 30px;
+        padding-left: 50px;
+    }
+    nav ul li a{
+        font-size: 16px;
+    }
+}
+@media (max-width:858px){
+    .checkbtn{
+        display: block;
+    }
+    ul{
+        position: fixed;
+        width: 150px;
+        height: 100vh;
+        background: #2c3e50;
+        top: 80px;
+        left: -100;
+        text-align: center;
+        transition: all .5s;
+    }
+    nav ul li a{
+        display:block;
+        margin: 50px 0;
+        line-height: 30px;
+
+    }
+    nav ul li a{
+        font-size: 20px;
+    }
+    a:hover,a.active{
+        background: none;
+        color: #000;
+    }
+    #check:checked ~ ul{
+        left: 0;
+    }
+}
+section{
+    background: url(my\ logo.png) no-repeat;
+    background-size: cover;
+    height: calc(100vh - 30px);
+}
+h1{
+    padding: 0 200px;
+    font-weight: bold;
+    height: auto;
+    font-size:40px;
+    line-height: 27px;
+}
+
+img{
+    width: 40px;
+    height: 90px;
+    border-radius: 50px;
+    margin-top: -15px;
+  }
+body {font-family: Arial, Helvetica, sans-serif;}
+
+
+
+
+button:hover {
+  opacity: 0.8;
+}
+button a{
+  color: white;
+}
+
+p{
+  padding: 0 100px;
+}
+.slide{
+  height: 110%;
+  width: 110px;
+  position: absolute;
+  background-color: #930e0e;
+  transition: 0.5s ease;
+  transform: translateX(-200px);
+}
+h2{
+
+  text-align: right;
+  padding: 15px 0;
+  line-height: 50px;
+  padding-right: 10px;
+  pointer-events: none;
+  display: none;
+  visibility: hidden;
+}
+ol li{
+  list-style: none;
+  margin: 0 7px;
+}
+ol li a{
+  color: #f6f7f9;
+  font-weight: 500;
+  padding: 9px 0;
+  display: block;
+  text-transform: capitalize;
+  text-decoration: none;
+  transition: 0.2s ease-out;
+}
+ol li:hover a{
+  color: #131313;
+  background-color: #0400ff;
+}
+
+ input{
+  display: none;
+  visibility: hidden;
+}
+.toggle{
+  position: absolute;
+  height: 30px;
+  width: 30px;
+  top: 15px;
+  left: 3px;
+  z-index: 1;
+  cursor: pointer;
+  border-radius: 2px;
+  background-color: #0b0b0b;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.toggle .common{
+  position: absolute;
+  height: 3px;
+  width: 20px;
+  background-color: #cd2b2b;
+  border-radius: 50px;
+  transition: 0.3s ease;
+  top: 20;
+  -webkit-appearance: none;
+}
+.toggle .top_line{
+  top: 7px;
+  left: 15px;
+  transform: translate(-50%,-3%);
+}
+.toggle .middle_line{
+  top: 15px;
+  left: 15px;
+  transform: translate(-50%,-3%);
+}
+.toggle .bottom_line{
+  top: 23px;
+  left: 15px;
+  transform: translate(-50%,-5%);
+}
+input:checked ~ .toggle .top_line{
+  left: 2px;
+  top: 14px;
+  width: 25px;
+  transform: rotate(45deg);
+}
+input:checked ~ .toggle .bottom_line{
+  left: 2px;
+  top: 14px;
+  width: 25px;
+  transform: rotate(-45deg);
+}
+input:checked ~ .toggle .middle_line{
+ opacity: 0;
+  transform: translateX(20px);
+}
+input:checked ~ .slide{
+  transform: translateX(0);
+  box-shadow: 0 0 15px rgba(8, 8, 8, 0.5);
+}
+marquee{
+  background-color: #850505;
+  width: 100%;
+  height: 13px;
+  margin-top: -1px;
+  margin-bottom: 0;
+}
+.container img{
+  width: 70%;
+  height: 70%;
+  border-radius: 1px;
+  margin: 0 50px;
+
+}
+.container button{
+  border-radius: 5px;
+  margin: 100px 50px;
+  background-color: #0400ff;
+
+  font-size: 10px;
+}

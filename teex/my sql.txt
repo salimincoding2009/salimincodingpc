@@ -1,0 +1,9 @@
+show databases;
+create database arewadb;
+use diplomadb;
+create table logtbl (sno int (2) auto_increment not null,fname varchar (40),sex char (6),phone varchar (20),primary key(sno));
+describe diptbl;
+select * from diptbl; 
+select * from logtbl where sex="female";
+select * from logtbl where sex="male";
+insert into logtbl values("1","salim","arewa-ict","male");
